@@ -1,0 +1,256 @@
+{
+  "stats": {
+    "bookings": {
+      "total": 850,
+      "change": 5
+    },
+    "todayUsers": {
+      "total": 2000,
+      "change": 1
+    },
+    "revenue": {
+      "total": 8500,
+      "change": -2
+    },
+    "analysis": {
+      "total": 500,
+      "change": 10
+    }
+  },
+  "analysis": [
+    {
+      "month": "Jan",
+      "value": 3000
+    },
+    {
+      "month": "Feb",
+      "value": 2500
+    },
+    {
+      "month": "Mar",
+      "value": 4000
+    },
+    {
+      "month": "Apr",
+      "value": 3200
+    },
+    {
+      "month": "May",
+      "value": 3800
+    },
+    {
+      "month": "Jun",
+      "value": 4200
+    },
+    {
+      "month": "Jul",
+      "value": 3900
+    },
+    {
+      "month": "Aug",
+      "value": 4500
+    }
+  ],
+  "transactions": [
+    {
+      "id": 1,
+      "type": "wallet",
+      "title": "Wallet",
+      "subtitle": "Starbucks",
+      "amount": 70.2,
+      "direction": "in"
+    },
+    {
+      "id": 2,
+      "type": "card",
+      "title": "Credit Card",
+      "subtitle": "Booked",
+      "amount": 20.2,
+      "direction": "out"
+    },
+    {
+      "id": 3,
+      "type": "transfer",
+      "title": "Transfer",
+      "subtitle": "Refund",
+      "amount": 30.2,
+      "direction": "in"
+    },
+    {
+      "id": 4,
+      "type": "paypal",
+      "title": "Paypal",
+      "subtitle": "Send Money",
+      "amount": 20.2,
+      "direction": "in"
+    }
+  ],
+  "bookingsByCountry": [
+    {
+      "country": "England",
+      "flag": "/Flags/GB.png",
+      "customers": 1200,
+      "bookings": 1400,
+      "value": "$190,700",
+      "bounce": "23.44%"
+    },
+    {
+      "country": "Brazil",
+      "flag": "/Flags/BR.png",
+      "customers": 400,
+      "bookings": 562,
+      "value": "$143,960",
+      "bounce": "32.14%"
+    },
+    {
+      "country": "United State",
+      "flag": "/Flags/US.png",
+      "customers": 1200,
+      "bookings": 2500,
+      "value": "$230,900",
+      "bounce": "29.9%"
+    },
+    {
+      "country": "Africa",
+      "flag": "/Flags/AFC.png",
+      "customers": 800,
+      "bookings": 1200,
+      "value": "$120,300",
+      "bounce": "22.45%"
+    },
+    {
+      "country": "Australia",
+      "flag": "/Flags/AU.png",
+      "customers": 2500,
+      "bookings": 3300,
+      "value": "$350,000",
+      "bounce": "38.40%"
+    },
+    {
+      "country": "Germany",
+      "flag": "/Flags/GER.png",
+      "customers": 2500,
+      "bookings": 3900,
+      "value": "$440,000",
+      "bounce": "40.22%"
+    }
+  ],
+  "growth": {
+    "year": 2025,
+    "value": 78
+  },
+  "earnings": {
+    "total": 89670,
+    "monthlyIncrease": 25
+  },
+  "admins": [
+    {
+      "id": "HP40012",
+      "name": "Roselle Ehrman",
+      "email": "roselle@gmail.com",
+      "role": "Super Admin",
+      "status": "Validated",
+      "gender": "Male",
+      "avatar": "/Admins/roselle.jpg"
+    },
+    {
+      "id": "HP40013",
+      "name": "Andriana",
+      "email": "adriana@gmail.com",
+      "role": "Content Admin",
+      "status": "Validated",
+      "gender": "Female",
+      "avatar": "/Admins/andriana.png"
+    },
+    {
+      "id": "HP40014",
+      "name": "Vacinzo",
+      "email": "vacinzo@gmail.com",
+      "role": "Booking Manager",
+      "status": "Validated",
+      "gender": "Male",
+      "avatar": "/Admins/vacinzo.png"
+    },
+    {
+      "id": "HP40015",
+      "name": "Jone Smith",
+      "email": "jone@gmail.com",
+      "role": "Super Admin",
+      "status": "Declined",
+      "gender": "Male",
+      "avatar": "/Admins/joneSmith.png"
+    },
+    {
+      "id": "HP40016",
+      "name": "Leatrice Kulik",
+      "email": "kulik@gmail.com",
+      "role": "Content Admin",
+      "status": "Validated",
+      "gender": "Male",
+      "avatar": "/Admins/leatrice.png"
+    },
+    {
+      "id": "HP40017",
+      "name": "Darron Handler",
+      "email": "darron@gmail.com",
+      "role": "Content Admin",
+      "status": "Validated",
+      "gender": "Male",
+      "avatar": "/Admins/darron.png"
+    },
+    {
+      "id": "HP40018",
+      "name": "Alvaro",
+      "email": "alvaro@gmail.com",
+      "role": "Content Admin",
+      "status": "Declined",
+      "gender": "Male",
+      "avatar": "/Admins/alvaro.png"
+    },
+    {
+      "id": "HP40019",
+      "name": "Clare",
+      "email": "clare@gmail.com",
+      "role": "Booking Manager",
+      "status": "Validated",
+      "gender": "Female",
+      "avatar": "/Admins/clare.jpg"
+    },
+    {
+      "id": "HP40020",
+      "name": "Leandro",
+      "email": "leandro@gmail.com",
+      "role": "Content Admin",
+      "status": "Declined",
+      "gender": "Male",
+      "avatar": "/Admins/leandro.png"
+    },
+    {
+      "id": "HP40021",
+      "name": "Leandro",
+      "email": "leandro@gmail.com",
+      "role": "Content Admin",
+      "status": "Declined",
+      "gender": "Male",
+      "avatar": "/Admins/leandro.png"
+    },
+    {
+      "id": "HP40022",
+      "name": "Leandro",
+      "email": "leandro@gmail.com",
+      "role": "Content Admin",
+      "status": "Declined",
+      "gender": "Male",
+      "avatar": "/Admins/leandro.png"
+    },
+    {
+      "id": "HP40023",
+      "name": "Leandro",
+      "email": "leandro@gmail.com",
+      "role": "Content Admin",
+      "status": "Declined",
+      "gender": "Male",
+      "avatar": "/Admins/leandro.png"
+    }
+  ]
+}
